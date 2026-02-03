@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <title>Currency Converter</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <h2>Currency Converter</h2>
+
+      <form id="currency-form">
+        <!-- Amount -->
+        <div class="amount">
+          <p>Enter Amount</p>
+          <input type="number" id="amount" placeholder="Enter amount" required />
+        </div>
+
+        <!-- Dropdown -->
+        <div class="dropdown">
+          <!-- FROM -->
+          <div class="from">
+            <p>From</p>
+            <div class="select-container">
+              <img id="from-flag" src="https://flagsapi.com/US/flat/64.png" />
+              <select id="from-currency"></select>
+            </div>
+          </div>
+
+          <!-- Swap Button -->
+          <i id="swap" class="fa-solid fa-arrow-right-arrow-left"></i>
+
+          <!-- TO -->
+          <div class="to">
+            <p>To</p>
+            <div class="select-container">
+              <img id="to-flag" src="https://flagsapi.com/IN/flat/64.png" />
+              <select id="to-currency"></select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Result -->
+        <div id="msg" class="msg"></div>
+
+        <!-- Button -->
+        <button id="convert-btn" type="submit">Get Exchange Rate</button>
+
+      </form>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

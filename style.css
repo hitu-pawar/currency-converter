@@ -1,0 +1,210 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* BODY */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f4e4ba, #ffecce);
+}
+
+/* MAIN CARD */
+.container {
+  background: #ffffffcc;
+  backdrop-filter: blur(5px);
+  padding: 2.5rem;
+  border-radius: 1.2rem;
+  width: 380px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: 0.3s ease;
+}
+
+.container:hover {
+  transform: scale(1.01);
+}
+
+/* TITLE */
+h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #4b365f;
+}
+
+/* Form */
+form {
+  margin: 2rem 0 1rem 0;
+}
+
+/* Input */
+form input {
+  width: 100%;
+  border: 1px solid #ccc;
+  font-size: 1.1rem;
+  height: 3rem;
+  padding-left: 0.7rem;
+  border-radius: 0.75rem;
+  transition: 0.2s;
+}
+
+form input:focus {
+  border-color: #af4d98;
+  box-shadow: 0 0 6px rgba(175, 77, 152, 0.3);
+}
+
+/* Dropdown container */
+.dropdown {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+/* Swap Icon */
+.dropdown i {
+  font-size: 1.7rem;
+  margin-top: 1rem;
+  cursor: pointer;
+  transition: 0.2s;
+  color: #4b365f;
+}
+
+.dropdown i:hover {
+  transform: rotate(90deg);
+  color: #af4d98;
+}
+
+/* Select Box */
+.select-container {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  width: 7rem;
+  padding: 0.3rem;
+  border-radius: 0.6rem;
+  border: 1px solid #ccc;
+  transition: 0.2s ease;
+}
+
+.select-container:hover {
+  border-color: #af4d98;
+  box-shadow: 0 0 6px rgba(175, 77, 152, 0.3);
+}
+
+.select-container img {
+  width: 2rem;
+  margin-right: 0.4rem;
+}
+
+.select-container select {
+  font-size: 1.05rem;
+  border: none;
+  outline: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* Result Message */
+.msg {
+  margin: 2rem 0;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #4b365f;
+}
+
+/* Button */
+form button {
+  width: 100%;
+  height: 3rem;
+  background-color: #af4d98;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 1.2rem;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+form button:hover {
+  background-color: #993e84;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(175, 77, 152, 0.4);
+}
+
+/* -------------------------------------- */
+/*           MOBILE RESPONSIVE             */
+/* -------------------------------------- */
+@media (max-width: 480px) {
+  body {
+    padding: 1rem;
+  }
+
+  .container {
+    width: 100%;
+    padding: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  form input {
+    height: 2.7rem;
+    font-size: 1rem;
+  }
+
+  .dropdown {
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+
+  .dropdown i {
+    font-size: 1.5rem;
+    margin: 0;
+  }
+
+  .select-container {
+    width: 100%;
+    justify-content: center;
+    padding: 0.5rem;
+  }
+
+  .select-container select {
+    font-size: 1rem;
+  }
+
+  .select-container img {
+    width: 1.6rem;
+  }
+
+  form button {
+    height: 2.8rem;
+    font-size: 1.1rem;
+  }
+
+  .msg {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 360px) {
+  h2 {
+    font-size: 1.3rem;
+  }
+
+  .select-container img {
+    width: 1.4rem;
+  }
+
+  .select-container {
+    padding: 0.4rem;
+  }
+}
